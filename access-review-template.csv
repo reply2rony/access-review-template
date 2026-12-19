@@ -1,0 +1,7 @@
+system,user,role,access_level,approved_by,last_reviewed,decision,reviewer,status,notes
+Sample ERP,user.a@example.com,Accounts officer,Standard,Sample manager,2026-01-15,Keep,IT lead (sample),Reviewed,Fictional sample row
+Sample ERP,user.b@example.com,Admin,Privileged,Sample manager,2026-01-15,Change,IT lead (sample),Pending,Reduce to standard role - sample
+Sample Email,user.c@example.com,Mailbox user,Standard,Sample manager,,Remove,IT lead (sample),Pending,Left sample team
+Sample File Share,user.d@example.com,Viewer,Read-only,Sample manager,2026-02-01,Keep,IT lead (sample),Reviewed,Fictional sample row
+Sample VPN,user.e@example.com,Remote user,Standard,Sample manager,,,,Overdue,Awaiting owner decision - sample
+Sample HR Portal,user.f@example.com,HR assistant,Standard,Sample manager,2026-02-10,Keep,IT lead (sample),Reviewed,Fictional sample row
